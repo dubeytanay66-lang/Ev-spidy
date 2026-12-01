@@ -1,0 +1,6 @@
+{
+  "name": "EV-SPIDY",
+  "description": "Futuristic personal AI voice assistant powered by Gemini with natural Hindi, English, and Hinglish reasoning, personal memory, task automation, and Android device controls.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
